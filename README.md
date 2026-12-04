@@ -1,4 +1,4 @@
-# Automotive Supply Chain & Quality Performance Analytics
+# Tracking Supplier Reliability & Defect Rates Analytics
 
 ## 📌 Project Overview
 This project is an end-to-end Business Intelligence solution built in Power BI to analyze the operational performance of an automotive supply chain. By integrating procurement, quality, and inventory data, this dashboard provides actionable insights into supplier delivery reliability, defect rates, rework costs, and stockout risks.
