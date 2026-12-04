@@ -31,16 +31,16 @@ The report is divided into four key analytical areas:
 ## 📸 Visual Showcase
 
 ### Executive Overview
-![Executive Overview](Executive Overview.png)
+![Executive Overview](Executive_Overview.png)
 
 ### Supplier Performance
-![Supplier Performance](Supplier Performance.png)
+![Supplier Performance](Supplier_Performance.png)
 
 ### Quality Analysis
-![Quality Analysis](Quality Analysis.png)
+![Quality Analysis](Quality_Analysis.png)
 
 ### Inventory & Procurement
-![Inventory Procurement](Inventory Procurement.png)
+![Inventory Procurement](Inventory_Procurement.png)
 
 ---
-*Created by [Swetha P]*
+*Created by [Your Name Here]*
