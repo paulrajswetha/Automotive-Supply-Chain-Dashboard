@@ -40,7 +40,7 @@ The report is divided into four key analytical areas:
 ![Quality Analysis](Quality_Analysis.png)
 
 ### Inventory & Procurement
-![Inventory Procurement](Inventory_Procurement.png)
+![Inventory Procurement](Inventory&Procurement.png)
 
 ---
 *Created by [Your Name Here]*
